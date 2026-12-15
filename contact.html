@@ -17,16 +17,54 @@
     <nav id="siteNav" aria-label="Main navigation">
       <a href="index.html">Home</a><a href="about.html">About Me</a><a href="journey.html">Journey</a>
       <a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="speech.html">Speech Contest</a>
-      <a href="qualification.html">JLPT N3</a><a href="dreams.html">My Dreams</a><a href="contact.html" aria-current="page">Contact</a>
+      <a href="qualification.html">JLPT N3</a><a href="dreams.html">My Dreams</a><a href="contact.html" aria-current="page">Contact</a><a href="resume.html">Resume</a>
     </nav>
   </header>
   <main>
-    <section class="section-wrap contact page-content">
-      <p class="eyebrow">THANK YOU FOR BEING HERE</p>
-      <h1 class="page-title">Let's connect.</h1>
-      <p>I'm learning, creating, and looking forward to the next chapter.</p>
-      <a class="button" href="https://github.com/" target="_blank" rel="noopener noreferrer">Find me on GitHub ↗</a>
-      <p class="muted tiny">Replace this GitHub link with your own profile URL before publishing.</p>
+    <section class="section-wrap section contact-page">
+      <div class="contact-heading">
+        <p class="eyebrow">THANK YOU FOR BEING HERE</p>
+        <h1 class="page-title">Let's connect.</h1>
+        <p class="contact-message">I'd love to connect with you!</p>
+      </div>
+      <div class="contact-card-grid">
+        <article class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.58 2.8.7A2 2 0 0 1 22 16.92Z"/></svg>
+          </div>
+          <p class="eyebrow">CALL OR TEXT</p>
+          <h2>Mobile</h2>
+          <p class="contact-detail" id="phoneNumber" data-copy-value="08069646115">080-6964-6115</p>
+          <div class="contact-card-actions">
+            <a class="button" href="tel:08069646115">Call <span aria-hidden="true">↗</span></a>
+            <button class="contact-copy" type="button" data-copy-target="phoneNumber"><span aria-hidden="true">▢</span> Copy number</button>
+          </div>
+        </article>
+        <article class="contact-card contact-card-email">
+          <div class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </div>
+          <p class="eyebrow">SEND ME A NOTE</p>
+          <h2>Email</h2>
+          <p class="contact-detail" id="emailAddress" data-copy-value="neupanesabina098@gmail.com">neupanesabina098@gmail.com</p>
+          <div class="contact-card-actions">
+            <a class="button" href="mailto:neupanesabina098@gmail.com">Email Me <span aria-hidden="true">↗</span></a>
+            <button class="contact-copy" type="button" data-copy-target="emailAddress"><span aria-hidden="true">▢</span> Copy email</button>
+          </div>
+        </article>
+        <article class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3A5 5 0 0 0 13 2.93l-1.72 1.72"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3A5 5 0 0 0 11 21.07l1.72-1.72"/></svg>
+          </div>
+          <p class="eyebrow">MY CODE &amp; PROJECTS</p>
+          <h2>GitHub</h2>
+          <p class="contact-detail">Explore my code and projects.</p>
+          <div class="contact-card-actions">
+            <a class="button" href="https://github.com/" target="_blank" rel="noopener noreferrer">Visit GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="contact-copy-status" id="contactCopyStatus" role="status" aria-live="polite"></p>
     </section>
     <section class="section-wrap page-next"><a class="text-link" href="index.html">Back to Home →</a></section>
   </main>

@@ -10,6 +10,8 @@ Files:
 - qualification.html
 - dreams.html
 - contact.html
+- resume.html
+- resume/ResumeSabina.pdf (original resume PDF)
 - style.css
 - script.js
 - assets/sabina-profile.jpeg
