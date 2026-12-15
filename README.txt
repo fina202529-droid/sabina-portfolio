@@ -1,7 +1,15 @@
 SABINA NEUPANE — PERSONAL WEBSITE
 
 Files:
-- index.html
+- index.html (home)
+- about.html
+- journey.html
+- skills.html
+- projects.html
+- speech.html
+- qualification.html
+- dreams.html
+- contact.html
 - style.css
 - script.js
 - assets/sabina-profile.jpeg
@@ -13,7 +21,7 @@ How to run:
 3. Open index.html in a browser, or use the Live Server extension.
 
 Before publishing:
-- Replace the GitHub link in index.html with your actual profile URL.
+- Replace the GitHub link in contact.html with your actual profile URL.
 - Review the personal information and photos you want to make public.
 - Add a professional email/contact link only if you want it public.
 
